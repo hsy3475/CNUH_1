@@ -1,0 +1,1066 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>충남대학교병원</title>
+
+    <!-- preconnect (한 번만) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- 노토 세리프 폰트 -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ✅ Pretendard CDN (모든 기기 적용) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+
+    <!-- 구글폰트 아이콘 + Playfair Display + Gowun Batang -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Gowun+Batang:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- css 연결 -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- 반응형 미디어쿼리 연결 -->
+    <link rel="stylesheet" href="responsive.css" />
+    <!-- 리믹스 아이콘 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ================ 상단 유틸리티 바 ============== -->
+    <div class="util-bar">
+      <div class="util-bar__inner">
+        <!-- 우측 링크 -->
+        <div class="util-bar__right">
+          <a href="#" class="util-bar__translate">언어선택 ▼</a>
+          <a href="#">로그인</a>
+          <a href="#">회원가입</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================헤더 / GNB 네비게이션======================== -->
+    <header class="header">
+      <div class="header__inner">
+        <!-- GNB 좌측 이미지 영역 -->
+        <div class="header__left-img">
+          <img
+            src="side_logo.jpg"
+            alt="배너 이미지"
+            class="header__left-img-img"
+          />
+        </div>
+        <!-- GNB 좌측 3개 메뉴 -->
+        <nav class="gnb gnb--left">
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">전문센터</a>
+            <div class="gnb__dropdown">
+              <a href="#">감마나이프센터</a>
+              <a href="#">국제진료센터</a>
+              <a href="#">신투석실</a>
+              <a href="#">중환자진료센터</a>
+              <a href="#">권역응급의료센터</a>
+              <a href="#">종합건강증진센터</a>
+              <a href="#">장기이식센터</a>
+              <a href="#">종합건강증진센터</a>
+              <a href="#">조혈모세포이식센터</a>
+              <a href="#">진료협력센터</a>
+            </div>
+          </div>
+
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">진료과/의료진</a>
+            <div class="gnb__dropdown">
+              <a href="#">진료과</a>
+              <a href="#">의료진 찾기</a>
+            </div>
+          </div>
+
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">예약/상담</a>
+            <!-- 섹션 구분된 메가 드롭다운 -->
+            <div class="gnb__dropdown gnb__dropdown--mega">
+              <!-- 섹션 1: 진료예약 -->
+              <div class="gnb__dropdown-section">
+                <p class="gnb__dropdown-title">진료예약</p>
+                <a href="#">예약안내</a>
+                <a href="#">외래예약</a>
+                <a href="#">간편예약</a>
+                <a href="#">인터넷진료예약</a>
+                <a href="#">종합검진예약</a>
+                <a href="#">국가건강검진</a>
+                <a href="#">FAQ</a>
+              </div>
+              <!-- 섹션 2: 예약확인 -->
+              <div class="gnb__dropdown-section">
+                <p class="gnb__dropdown-title">예약확인</p>
+                <a href="#">인터넷진료예약확인</a>
+                <a href="#">종합검진예약확인</a>
+                <a href="#">진료내역 및 예약 조회</a>
+              </div>
+              <!-- 섹션 3: 증명서발급 -->
+              <div class="gnb__dropdown-section">
+                <p class="gnb__dropdown-title">증명서발급</p>
+                <a href="#">제증명/진단서 발급</a>
+                <a href="#">의무기록사본/CD복사</a>
+                <a href="#">국제공인예방접종증명서(황열)</a>
+              </div>
+              <!-- 섹션 4: 비급여진료비 -->
+              <div class="gnb__dropdown-section">
+                <p class="gnb__dropdown-title">비급여진료비</p>
+                <a href="#">비급여진료비 안내</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- 중앙 로고 -->
+        <div class="header__logo">
+          <img src="header_logo_img.jpg" alt="#" class="header__logo-img" />
+        </div>
+
+        <!-- GNB 우측 3개 메뉴 -->
+        <nav class="gnb gnb--right">
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">입퇴원안내</a>
+            <div class="gnb__dropdown">
+              <a href="#">입원절차안내</a>
+              <a href="#">퇴원절차안내</a>
+              <a href="#">입원생활안내</a>
+              <a href="#">환자참여방법안내</a>
+              <a href="#">간호·간병통합서비스안내</a>
+            </div>
+          </div>
+
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">이용안내</a>
+            <div class="gnb__dropdown">
+              <a href="#">고객지원</a>
+              <a href="#">오시는 길</a>
+              <a href="#">원내배치도</a>
+              <a href="#">모바일앱</a>
+              <a href="#">전화번호</a>
+              <a href="#">주차안내</a>
+              <a href="#">편의시설</a>
+              <a href="#">장례식장</a>
+              <a href="#">정보공개</a>
+              <a href="#">청렴센터</a>
+              <a href="#">공정계약모니터링</a>
+            </div>
+          </div>
+
+          <div class="gnb__item">
+            <a class="gnb__link" href="#">병원소개</a>
+            <div class="gnb__dropdown">
+              <a href="#">병원소식</a>
+              <a href="#">행복지기</a>
+              <a href="#">홍보동영상</a>
+              <a href="#">서비스헌장</a>
+              <a href="#">공공보건의료</a>
+              <a href="#">발전기금</a>
+              <a href="#">협력기관</a>
+              <a href="#">개원 54주년 웹 역사관</a>
+            </div>
+          </div>
+        </nav>
+
+        <!-- 우측 아이콘 (검색 + 햄버거) -->
+        <div class="header__icons">
+          <!--  id 추가 -->
+          <i class="ri-search-2-line" id="searchToggle"></i>
+          <i class="ri-menu-fill"></i>
+        </div>
+      </div>
+
+      <!-- 검색창 토글 -->
+      <div class="search-bar" id="searchBar">
+        <div class="search-bar__inner">
+          <input
+            class="search-bar__input"
+            id="searchInput"
+            type="text"
+            placeholder="검색어를 입력하세요."
+            autocomplete="off"
+          />
+          <i class="ri-search-2-line search-bar__icon"></i>
+          <!-- 닫기 버튼 -->
+          <button class="search-bar__close" id="searchClose">
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 메인 배너======================== -->
+    <section class="main-banner">
+      <!-- 슬라이더 영역 -->
+      <div class="main-banner__slider">
+        <div class="main-banner__track" id="bannerTrack">
+          <!-- 슬라이드 1 -->
+          <div class="main-banner__slide is-active">
+            <img src="main_banner_1.JPG" alt="배너1" class="main-banner__img" />
+            <div class="main-banner__caption main-banner__caption-1">
+              <h2 class="main-banner__title">
+                사람을 향한 마음<br />의학을 넘어선 신뢰
+              </h2>
+              <p class="main-banner__sub">
+                충남대학교병원이 당신의 건강한 내일을 함께합니다.
+              </p>
+            </div>
+          </div>
+
+          <!-- 슬라이드 2 -->
+          <div class="main-banner__slide">
+            <img src="main_banner_2.jpg" alt="배너2" class="main-banner__img" />
+            <div class="main-banner__caption main-banner__caption-2">
+              <h2 class="main-banner__title">
+                풍부한 임상 노하우<br />
+                데이터 중심의 통증 솔루션
+              </h2>
+              <p class="main-banner__sub">
+                숙련된 경험과 첨단 의료 장비를 바탕으로 정교한 맞춤형 진료를
+                제공합니다.
+              </p>
+            </div>
+          </div>
+
+          <!-- 슬라이드 3 -->
+          <div class="main-banner__slide">
+            <img src="main_banner_3.JPG" alt="배너3" class="main-banner__img" />
+            <div class="main-banner__caption main-banner__caption-3">
+              <h2 class="main-banner__title">
+                당신의 건강한 일상 <br />
+                그 소중한 회복을 위해
+              </h2>
+              <p class="main-banner__sub">
+                환자의 목소리에 귀 기울이는 정성 어린 케어를 약속합니다.
+              </p>
+            </div>
+          </div>
+
+          <!-- 슬라이드 4 -->
+          <div class="main-banner__slide">
+            <img src="main_banner_4.JPG" alt="배너4" class="main-banner__img" />
+            <div class="main-banner__caption main-banner__caption-4">
+              <h2 class="main-banner__title">
+                생명을 향한 가장 정교하고 <br />
+                흔들림 없는 안심
+              </h2>
+              <p class="main-banner__sub">
+                충남대학교병원의 자부심으로 선도하는 수술 시스템과 전인적 케어
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 좌우 버튼 -->
+        <button
+          class="main-banner__btn main-banner__btn--prev"
+          id="bannerPrev"
+          aria-label="이전"
+        >
+          &#10094;
+        </button>
+        <button
+          class="main-banner__btn main-banner__btn--next"
+          id="bannerNext"
+          aria-label="다음"
+        >
+          &#10095;
+        </button>
+
+        <!-- 인디케이터 바 -->
+        <div class="main-banner__indicator">
+          <span class="main-banner__ind-cur" id="bannerCur">1</span>
+          <div class="main-banner__ind-track">
+            <div class="main-banner__ind-fill" id="bannerFill"></div>
+          </div>
+          <span class="main-banner__ind-tot">4</span>
+        </div>
+      </div>
+
+      <!-- ==============퀵 메뉴 - 배너 위 오버레이============= -->
+      <div class="quick-menu">
+        <div class="quick-menu__inner">
+          <a class="quick-menu__item" href="#">
+            <i class="ri-calendar-check-fill"></i>
+            <span class="quick-menu__label">첫 방문고객 빠른예약</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-calendar-check-line"></i>
+            <span class="quick-menu__label">인터넷 간편 예약</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-user-search-line"></i>
+            <span class="quick-menu__label">진료과 / 의료진 검색</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-booklet-line"></i>
+            <span class="quick-menu__label">이용안내</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-file-3-line"></i>
+            <span class="quick-menu__label">증명서 발급</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-map-pin-2-line"></i>
+            <span class="quick-menu__label">오시는 길</span>
+          </a>
+          <a class="quick-menu__item" href="#">
+            <i class="ri-pushpin-2-line"></i>
+            <span class="quick-menu__label">공고 안내</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================진료과 ============================ -->
+    <section class="dept-section">
+      <!-- 섹션 헤더 -->
+      <div class="dept-section__header">
+        <div>
+          <h2 class="dept-section__title">진료과</h2>
+          <p class="dept-section__sub">따뜻한 진료, 최고 수준의 전문성</p>
+        </div>
+        <a class="dept-section__more" href="#"
+          >전체보기
+          <span class="dept-section__more-plus">+</span>
+        </a>
+      </div>
+
+      <!-- 슬라이더 래퍼 - 버튼 포함 -->
+      <div class="dept-slider-outer">
+        <!-- 이전 버튼 -->
+        <button class="dept-slider__btn" id="deptPrev">&#8249;</button>
+
+        <!-- 컨텐츠 그리드 -->
+        <div class="dept-slider-wrap">
+          <div class="dept-grid" id="deptGrid">
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">가정의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-home-heart-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">감염내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-virus-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">내분비내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-drop-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">마취통증의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-syringe-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">비뇨의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-men-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">산부인과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-women-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">성형외과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-user-5-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">소아청소년과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> child_care </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">소화기내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> gastroenterology </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">신경과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> neurology </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">신경외과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> ent </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">신장내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> nephrology </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">심장내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-heart-3-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">영상의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-microscope-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">외과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> surgical </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">응급의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> e911_emergency </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">재활의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-walk-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">정신건강의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-mental-health-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">정형외과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> rheumatology </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">진단검사의학과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> biotech </span>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">치과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <i class="ri-tooth-line"></i>
+            </a>
+            <a class="dept-item" href="#">
+              <div class="dept-item__top">
+                <span class="dept-item__name">호흡기내과</span>
+                <span class="dept-item__link">바로가기 +</span>
+              </div>
+              <span class="material-symbols-outlined"> pulmonology </span>
+            </a>
+          </div>
+          <!-- /dept-grid -->
+        </div>
+        <!-- /dept-slider-wrap -->
+
+        <!-- 다음 버튼 -->
+        <button class="dept-slider__btn" id="deptNext">&#8250;</button>
+      </div>
+      <!-- /dept-slider-outer -->
+
+      <!-- 하단 페이지 -->
+      <div class="dept-pager">
+        <span class="dept-pager__num">
+          <span id="deptCurrent">1</span> / <span id="deptTotal">4</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- ===================== 서브배너 (스토리)======================= -->
+    <section class="story-section">
+      <!-- 배경 이미지 자리 (전체 섹션이 배경) -->
+      <!-- 실제 사용 시: style="background-image: url('이미지경로.jpg');" 추가 -->
+      <div class="story-section__inner">
+        <!-- 좌측: 큰 타이틀 텍스트 오버레이 영역 -->
+        <div class="story-section__left">
+          <span class="story-section__label">CHUNGNAM</span>
+          <!-- 큰 Story 텍스트 -->
+          <div class="story-section__big-title">
+            <svg
+              class="story-svg"
+              viewBox="0 0 320 150"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient id="storyGradient" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#055955" />
+                  <stop offset="25.5%" stop-color="#055955" />
+                  <stop offset="18%" stop-color="rgb(233,233,233)" />
+                  <stop offset="100%" stop-color="rgb(233,233,233)" />
+                </linearGradient>
+              </defs>
+
+              <!-- 레이어 ① 획 쓰기용 (단색) -->
+              <text
+                class="story-svg__text"
+                x="0"
+                y="130"
+                font-family="'Playfair Display', serif"
+                font-size="130"
+                font-weight="100"
+                font-style="italic"
+                fill="none"
+                stroke="rgb(233,233,233)"
+                stroke-width="1.2"
+              >
+                Story
+              </text>
+
+              <!-- 레이어 ② 그라디언트 fill (획 끝나면 페이드인) -->
+              <text
+                class="story-svg__fill"
+                x="0"
+                y="130"
+                font-family="'Playfair Display', serif"
+                font-size="130"
+                font-weight="100"
+                font-style="italic"
+                fill="url(#storyGradient)"
+                stroke="none"
+              >
+                Story
+              </text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 우측: 기존 텍스트 콘텐츠 -->
+        <div class="story-section__content">
+          <h2 class="story-section__title">
+            미래의료를 만들어가는 인간다움의 <strong>가치</strong>를 실현한다.
+          </h2>
+          <p class="story-section__text">
+            우리 병원은 1972년 중부권 최초의 교육병원으로 첫발을 내디딘 이래,
+            우수한 의료진과 첨단 의료 장비를 갖추고 비약적인 발전을 거듭해
+            왔습니다. 그동안 사랑과 정성으로 환자 진료에 매진하며 변화와 개혁을
+            향한 발걸음을 멈추지 않았습니다. <span class="br"></span>
+
+            이러한 노력의 결과로 우리 병원의 전문성과 의료역량은 대내외적인
+            평가지표를 통해 높게 인정받고 있으며, 이제는 세계 의료의 역사를
+            새롭게 써 내려가는 병원으로 성장하고 있습니다.<span
+              class="br"
+            ></span>
+
+            특히 2020년 7월에는 그간 축적된 성과를 바탕으로 세종특별자치시
+            최초의 대학병원인 세종충남대학교병원을 개원하며 또 한 번의 새로운
+            도약을 시작했습니다. 앞으로도 사람 중심의 의료와 생명존중의 정신을
+            소중히 지키며, 우리 모두가 함께 행복한 병원을 만들어 갈 것을
+            약속드립니다. <span class="br"></span>
+
+            충남대학교병원에 변함없는 신뢰와 따뜻한 성원을 보내주시는 여러분께
+            깊은 감사의 인사를 올립니다.
+          </p>
+          <a class="story-section__more" href="#">더보기 +</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== 최신소식 ======================= -->
+    <section class="news-section">
+      <!-- 섹션 헤더 -->
+      <div class="news-section__header">
+        <div>
+          <h2 class="news-section__title">최신소식</h2>
+          <p class="news-section__sub">
+            충남대학교병원의 최신소식을 확인하세요.
+          </p>
+        </div>
+        <a class="news-section__more" href="#"
+          >전체보기
+          <span class="news-section__more-plus">+</span>
+        </a>
+      </div>
+
+      <!-- 슬라이더 래퍼 -->
+      <div class="news-slider-wrap">
+        <!-- 이전 버튼 -->
+        <button class="news-slider__btn news-slider__btn--prev" id="newsPrev">
+          &#8249;
+        </button>
+
+        <!-- 슬라이드 트랙 -->
+        <div class="news-slider" id="newsSlider">
+          <!-- 뉴스 카드 1 -->
+          <div class="news-card">
+            <img src="news_1.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">언론보도</span>
+              <p class="news-card__title">
+                소아청소년암 환아 위한 어린이날 행사 열어
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 05. 04</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 2 -->
+          <div class="news-card">
+            <img src="news_2.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">언론보도</span>
+              <p class="news-card__title">
+                대전충청권역 의료재활센터 2026년 어린이 날 행사
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 04. 30</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 3 -->
+          <div class="news-card">
+            <img src="news_3.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">언론보도</span>
+              <p class="news-card__title">
+                지역장애인보건의료센터 2026년 대전광역시 장애인 혈당관리
+                프로그램 운영
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 04. 30</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 4 -->
+          <div class="news-card">
+            <img src="news_4.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">언론보도</span>
+              <p class="news-card__title">
+                슬기로운 건강생활을 위한 시민건강 아카데미 '뇌혈관질환 바로알기
+                건강강좌' 열어
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 04. 30</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 5 (다음 슬라이드) -->
+          <div class="news-card">
+            <img src="news_5.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">병원소식</span>
+              <p class="news-card__title">
+                대전·세종 응급의료기관 병원장 지역 첫 합동회의
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 04. 30</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 뉴스 카드 6 -->
+          <div class="news-card">
+            <img src="news_6.JPG" alt="뉴스 이미지" class="news-card__thumb" />
+            <div class="news-card__body">
+              <span class="news-card__category">병원소식</span>
+              <p class="news-card__title">
+                신생아중환자실 의료진 헌신으로 23주 600g 아기, 건강하게 가족
+                품에 안겨
+              </p>
+              <div class="news-card__footer">
+                <p class="news-card__date">2026. 04. 28</p>
+                <button class="news-card__menu">⋮</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /news-slider -->
+
+        <!-- 다음 버튼 -->
+        <button class="news-slider__btn news-slider__btn--next" id="newsNext">
+          &#8250;
+        </button>
+      </div>
+    </section>
+
+    <!-- =================== PR 배너 ====================== -->
+    <section class="pr-section">
+      <!-- 슬라이더 래퍼 -->
+      <div class="pr-slider-wrap">
+        <!-- 슬라이드 트랙 -->
+        <div class="pr-slider" id="prSlider">
+          <!-- 슬라이드 1 -->
+          <div class="pr-slide">
+            <div class="pr-slide__text">
+              <h3 class="pr-slide__title">
+                54주년 발자취, <br />
+                100년 미래의료의 길을 열다
+              </h3>
+              <p class="pr-slide__desc">
+                마음을 담은 진료, 기록으로 남긴 50년의 진심
+              </p>
+              <button class="pr-slide__plus">+</button>
+            </div>
+            <a href="#"
+              ><img src="pr.JPG" alt="pr이미지" class="pr-slide__img"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 오시는 길 + 진료시간 + 대표전화 (정보) ============= -->
+    <section class="app-info-section">
+      <div class="app-info-section__inner">
+        <!-- 그리드 1: 오시는 길 -->
+        <div class="app-info-block">
+          <i class="ri-map-pin-2-fill"></i>
+          <h3 class="info-block__title">오시는 길</h3>
+          <p class="info-block__address">
+            (35015)대전광역시 중구 문화로 282 충남대학교병원
+          </p>
+          <a class="info-block__map-btn" href="#">카카오지도</a>
+          <a class="info-block__map-btn" href="#">주소 문자전송</a>
+        </div>
+
+        <!-- 그리드 2: 진료시간 -->
+        <div class="app-info-block">
+          <i class="ri-time-fill"></i>
+          <h3 class="info-block__title">진료시간</h3>
+          <table class="hours-table">
+            <tr>
+              <td>월 ~ 금</td>
+              <td>오전 09:00 ~ 오후 06:00</td>
+            </tr>
+            <tr>
+              <td>점심시간</td>
+              <td>오후 12:00 ~ 오후 01:00</td>
+            </tr>
+            <tr>
+              <td>주말/공휴일</td>
+              <td>휴진</td>
+            </tr>
+            <tr>
+              <td>응급실</td>
+              <td>24시간 365일</td>
+            </tr>
+          </table>
+        </div>
+
+        <!-- 그리드 3: 대표전화 -->
+        <div class="app-info-block">
+          <i class="ri-phone-fill"></i>
+          <h3 class="info-block__title">대표전화</h3>
+          <p class="phone-main">1599-7123</p>
+          <ul class="phone-list">
+            <li>
+              <span>말로거는전화</span
+              ><span
+                >1636 누르고 "충남대학교병원"이라고 말하면 자동연결됩니다.</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 지도 - 1620 전체 너비 -->
+      <div class="app-info-map">
+        <iframe
+          src="https://map.naver.com/p/entry/place/11559175"
+          width="100%"
+          height="260"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- ==================== 협력 병원 =============================== -->
+    <section class="partners-section">
+      <div class="partners-section__inner">
+        <p class="partners-section__title">협력기관</p>
+        <div class="partners-list" id="partnersList">
+          <a href="#"
+            ><img src="1.jpg" alt="충남대학교" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img
+              src="2.jpg"
+              alt="의과대학/의학전문대학원"
+              class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="3.jpg" alt="충남대학교 암연구소" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="4.jpg" alt="충청남도" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="5.jpg" alt="대전광역시" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="6.jpg" alt="보건복지부" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="7.jpg" alt="국민건강보험" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="8.jpg" alt="대한병원협회" class="partner-logo"
+          /></a>
+          <a href="#"><img src="9.jpg" alt="교육부" class="partner-logo" /></a>
+          <a href="#"
+            ><img src="10.jpg" alt="국민권익위원회" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img
+              src="11.jpg"
+              alt="공공기관 채용정보시스템"
+              class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="12.jpg" alt="국가보건정보보호포털" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="13.jpg" alt="대전보훈병원" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="14.jpg" alt="대전한국병원" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="15.jpg" alt="충청남도 서산의료원" class="partner-logo"
+          /></a>
+          <a href="#"
+            ><img src="16.jpg" alt="홍성의료원" class="partner-logo"
+          /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== 푸터 =============================== -->
+    <footer class="footer">
+      <!-- 상단: 링크 + 정보 -->
+      <div class="footer__top">
+        <img src="footer_logo_2.JPG" alt="로고" class="footer__logp" />
+        <!-- 푸터 메뉴 링크 -->
+        <div class="footer__links-container">
+          <div class="footer__links" style="margin-bottom: 16px">
+            <a href="#">정보공개</a>
+            <a href="#" class="bold">개인정보처리방침</a>
+            <a href="#" class="bold">영상정보처리기기 운영관리방침</a>
+            <a href="#">비급여진료비</a>
+            <a href="#">환자권리장전</a>
+            <a href="#">전화번호안내</a>
+            <a href="#">청렴센터</a>
+          </div>
+          <!-- 푸터 주소 안내 -->
+          <div class="footer__info">
+            (35015)대전광역시 중구 문화로 282 충남대학교병원 &nbsp;|&nbsp;
+            대표자명 : 조강희 &nbsp;|&nbsp; 사업자등록번호 : 305-82-08811
+            &nbsp;|&nbsp; 대표전화 : 1599-7123 &nbsp;|&nbsp; 말로거는전화 : 1636
+          </div>
+        </div>
+      </div>
+
+      <!-- 중간: 인증마크 + SNS -->
+      <div class="footer__mid">
+        <div class="footer__badges">
+          <!-- 배지 1 -->
+          <div class="footer__badge-item">
+            <img src="footer_icon_1.JPG" alt="ISMS인증" class="footer__badge" />
+            <div class="footer__badge-text">
+              <span>[인증범위]</span>
+              <span>의료정보시스템(OCS/EMR) 홈페이지 서비스 운영</span>
+              <span>[유효기간] 2023.12.02. ~ 2026.12.01.</span>
+            </div>
+          </div>
+          <!-- 배지 2 -->
+          <div class="footer__badge-item">
+            <img
+              src="footer_icon_2.JPG"
+              alt="보건복지부인증기관"
+              class="footer__badge"
+            />
+            <div class="footer__badge-text">
+              <span>보건복지부</span>
+              <span>인증의료기관</span>
+              <span>2023.02~2027.02</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer__socials">
+          <i class="ri-kakao-talk-fill" title="카카오톡"></i>
+          <!-- 카톡 -->
+          <i class="ri-tiktok-fill" title="틱톡"></i>
+          <!-- 틱톡 -->
+          <i class="ri-instagram-fill" title="인스타그램"></i>
+          <!-- 인스타 -->
+          <i class="ri-blogger-fill" title="블로그"></i>
+          <!-- 블로그 -->
+          <i class="ri-youtube-fill" title="유튜브"></i>
+          <!-- 유튜브 -->
+          <i class="ri-chat-new-fill" title="카카오톡 플러스친구"></i>
+          <!-- 카톡 플친-->
+        </div>
+      </div>
+
+      <!-- 하단: 카피라이트 -->
+      <div class="footer__bottom">
+        COPYRIGHT BY CHUNGNAM NATIONAL UNIVERSITY HOSPITAL ALL RIGHTS RESERVED
+      </div>
+    </footer>
+
+    <!-- =============== 플로팅 퀵 버튼 (우측 고정) ====================== -->
+    <div class="floating-btns">
+      <div class="floating-btn">
+        <i class="ri-smartphone-line"></i>
+        <span>전화예약</span>
+      </div>
+      <div class="floating-btn">
+        <i class="ri-computer-line"></i>
+        <span>인터넷예약</span>
+      </div>
+      <div class="floating-btn">
+        <i class="ri-sticky-note-line"></i>
+        <span>증명서발급</span>
+      </div>
+      <div class="floating-btn">
+        <i class="ri-user-line"></i>
+        <span>채용공고</span>
+      </div>
+      <div class="floating-btn">
+        <i class="ri-customer-service-2-line"></i>
+        <span>챗봇상담</span>
+      </div>
+    </div>
+
+    <!-- ================== 팝업 배너 ============================== -->
+    <div class="popup-overlay" id="popupOverlay">
+      <div class="popup">
+        <div class="popup__img">
+          <!-- 왼쪽 컬러 패널 -->
+          <div class="popup__left">
+            <span class="popup__tag">대전 시민 무료 건강 강좌</span>
+            <p class="popup__kicker">
+              충남대학교병원 × 중구중독관리통합지원센터
+            </p>
+            <h2 class="popup__title">중독 습관<br /><span>관리하기</span></h2>
+            <div class="popup__divider"></div>
+
+            <div class="popup__info-row">
+              <i class="ti ti-calendar"></i>
+              <div>
+                <div class="popup__info-label">일시</div>
+                <div class="popup__info-val">2026.05.20(수) 오후 2시</div>
+              </div>
+            </div>
+
+            <div class="popup__info-row">
+              <i class="ti ti-map-pin"></i>
+              <div>
+                <div class="popup__info-label">장소</div>
+                <div class="popup__info-val">
+                  충남대학교병원<br />임상교육시뮬레이션센터 1층
+                </div>
+              </div>
+            </div>
+
+            <div class="popup__info-row">
+              <i class="ti ti-user"></i>
+              <div>
+                <div class="popup__info-label">강사</div>
+                <div class="popup__info-val">
+                  김주은 교수
+                  <span class="popup__info-sub"
+                    >(충남대 심리학과 · 중구중독관리통합지원센터장)</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="popup__info-row">
+              <i class="ti ti-phone"></i>
+              <div>
+                <div class="popup__info-label">문의</div>
+                <div class="popup__info-val">042.251.9730</div>
+              </div>
+            </div>
+
+            <button class="popup__cta">무료 강좌 신청하기</button>
+            <p class="popup__notice">
+              ※ 참석자 전원에게 소정의 기념품을 드립니다.
+            </p>
+          </div>
+
+          <!-- 오른쪽 이미지 영역 -->
+          <div class="popup__right">
+            <img src="pop_up.JPG" alt="중독습관 관리하기" />
+          </div>
+        </div>
+
+        <div class="popup__footer">
+          <label style="font-size: 14px; cursor: pointer">
+            <input type="checkbox" id="popupHide" /> 오늘 하루 그만 보기
+          </label>
+
+          <!-- closePopup() : 체크박스 확인 후 24시간 숨김  -->
+          <button class="popup__close-btn" onclick="closePopup()">닫기</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== JS  파일 연결 ====================== -->
+    <script src="main.js"></script>
+  </body>
+</html>
