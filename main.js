@@ -41,9 +41,9 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
 
-    /* 자동 재생 - ✅ 임시 중단 */
+    /* 자동 재생 */
     function start() {
-      /* timer = setInterval(() => go(idx + 1), 6000); */
+      timer = setInterval(() => go(idx + 1), 6000);
     }
     function reset() {
       clearInterval(timer);
@@ -59,21 +59,12 @@ document.addEventListener("DOMContentLoaded", function () {
       reset();
     });
 
-    /* ✅ 모든 슬라이드 한꺼번에 표시 */
-    slides.forEach((slide) => {
-      slide.classList.add("is-active");
-      slide.style.position = "relative";
-      slide.style.opacity = "1";
-    });
-
     start();
   })();
 
   const fadeObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (true) return; /* ✅ 임시 - 스크롤 페이드 효과 전체 중단 */
-
         if (entry.isIntersecting) {
           /* 보이면 페이드인 */
           entry.target.classList.add("section--visible");
@@ -131,30 +122,13 @@ document.addEventListener("DOMContentLoaded", function () {
   );
 
   fadeTargets.forEach((el) => {
-    el.classList.add("section--visible"); /* ✅ 임시 - 전부 바로 표시 */
-    /* fadeObserver.observe(el); */ /* ✅ 임시 비활성화 */
+    fadeObserver.observe(el);
   });
-
-  /* ===== story-section 애니메이션 전부 즉시 활성화 ===== */
-  const storySection = document.querySelector(".story-section");
-  if (storySection) {
-    const label = storySection.querySelector(".story-section__label");
-    const storyText = storySection.querySelector(".story-svg__text");
-    const storyFill =
-      storySection.querySelector(".story-svg__fill"); /* 그라디언트 레이어 */
-    if (label) label.classList.add("label--visible"); /* ✅ 임시 즉시 표시 */
-    if (storyText)
-      storyText.classList.add("text--draw"); /* ✅ 임시 즉시 표시 */
-    if (storyFill)
-      storyFill.classList.add("fill--visible"); /* ✅ 임시 즉시 표시 */
-  }
 
   /* ==========팝업 배너 - 오늘 하루 그만 보기 ============= */
   const popupOverlay = document.getElementById("popupOverlay");
   const popupHideCheckbox = document.getElementById("popupHide");
 
-  /* ✅ localStorage 저장값 초기화 - 팝업 항상 표시 */
-  localStorage.removeItem("popupHideUntil");
   try {
     const hideUntil = localStorage.getItem("popupHideUntil");
     const now = new Date().getTime();
@@ -304,10 +278,10 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
-    /* ✅ 임시 - 진료과 전체 아이템 다 표시 */
-    deptItems.forEach((item) => {
+    /* 초기 - 첫 페이지 6개만 표시 */
+    deptItems.forEach((item, i) => {
       item.style.transition = "opacity 0.3s ease, transform 0.3s ease";
-      item.style.display = "flex";
+      item.style.display = i < deptVisible ? "flex" : "none";
       item.style.opacity = "1";
       item.style.transform = "translateX(0)";
     });
@@ -392,9 +366,9 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
-    /* ✅ 임시 - 뉴스 카드 전체 다 표시 */
-    newsCards.forEach((card) => {
-      card.style.display = "block";
+    /* 초기 - 첫 4개만 표시 */
+    newsCards.forEach((card, i) => {
+      card.style.display = i < visibleCount ? "block" : "none";
       card.style.opacity = "1";
       card.style.transform = "translateY(0)";
     });
@@ -418,9 +392,6 @@ document.addEventListener("DOMContentLoaded", function () {
       threshold: 0.3 /* ✅ 30% 보일 때 발동 */,
     },
   );
-
-  /* ✅ 임시 - PR 슬라이드 즉시 active */
-  prSlide.classList.add("active");
 
   prObserver.observe(prSlide);
 
